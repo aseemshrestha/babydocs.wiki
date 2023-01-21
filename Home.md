@@ -1,4 +1,4 @@
-Requirements:
+Requirements API ( backend ):
 
 **User Login Flow**:
    * user registration is mandatory to access the application.
@@ -22,6 +22,9 @@ Requirements:
 **Activity**
  * users activity needs to be recorded
  * activity like login, logout, post type switch from private to public ( for e.g. ) for outside visibility, password change, likes, follow etc should be recorded.
+
+Likes, Follow, Video upload ( still left to be developed )
+Brainstorm more :))
 
 
 
