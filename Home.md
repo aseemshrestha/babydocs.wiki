@@ -23,7 +23,7 @@ Requirements API ( backend ):
  * users activity needs to be recorded
  * activity like login, logout, post type switch from private to public ( for e.g. ) for outside visibility, password change, likes, follow etc should be recorded.
 
-Likes, Follow, Video upload ( still left to be developed )
+Likes, Follow, Video upload ( yet to be developed )
 Brainstorm more :))
 
 
