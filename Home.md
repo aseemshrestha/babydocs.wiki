@@ -11,13 +11,13 @@ Requirements API ( backend ):
  * Backend services are accessible based on Roles assigned to user.
 
 **User Posts**
- * for user to post anything, child account needs to created.
- * posts can be text only, image albums and videos. Videos are yet to be developed. All posts by default will be PRIVATE ( only visible to you ).
- * user can edit/delete his/her own posts. If post is deleted, it should delete all metadata associated with posts like comments, albums etc.
- * every post can be commented. Comments can be edited /deleted by the person who commented or the post owner only. When you delete comment, it should delete comment only not the main post.
- * if a post has images, images can deleted as well or add more images to existing post.
+ * Child account is mandatory to post anything as we are documenting about child.
+ * posts can be text only, image albums and videos. Videos are yet to be developed. All posts by default will be PRIVATE ( only visible to you ). Post type needs can be changed to PUBLIC or WITHIN_NETWORK for broader visibility.
+ * user can edit and delete his/her own posts. If post is deleted, it should delete all metadata associated with posts like comments, albums etc.
+ * every post can be commented. Comments can be edited and deleted by the person who commented or the post owner only. When you delete comment, it should delete comment only, not the main post.
+ * if a post has images, images can deleted as well or add more images to existing post. If album is created, user should be allowed to add add/delete images from that album at any given point of time.
  * user should be able to retrieve all his posts and comments / images associated with his posts.
- * user should be able to comment on each post ( main post ) and on each associated with the post.
+ * user should be able to comment on each post ( main post ) and on each image associated with the post.
 
 **Activity**
  * users activity needs to be recorded
